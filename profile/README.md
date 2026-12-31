@@ -7,15 +7,15 @@
   </a>
 </p>
 
-<h3 align="center">The AI product marketing platform</h3>
+<h3 align="center">Your product marketing brain, always current</h3>
 
-<p align="center">Nine autonomous agents for market research, competitive intelligence, win/loss, ICP and personas, positioning, and messaging. Your agents handle execution. You own the strategy.</p>
+<p align="center">Calven is an AI product marketing platform that gives your team one product marketing brain: your market, competitors, buyers, positioning and messaging, researched and sourced. Nine agents keep it current, and strategy changes arrive as drafts your team approves.</p>
 
 <p align="center">
   <a href="https://calven.ai/?utm_source=github&utm_medium=oss&utm_campaign=org-profile">calven.ai</a> ·
   <a href="https://calven.ai/mcp?utm_source=github&utm_medium=oss&utm_campaign=org-profile">Calven MCP</a> ·
   <a href="https://calven.ai/resources?utm_source=github&utm_medium=oss&utm_campaign=org-profile">Resources</a> ·
-  <a href="https://app.calven.ai/sign-up?utm_source=github&utm_medium=oss&utm_campaign=org-profile">14-day trial, no card</a>
+  <a href="https://app.calven.ai/sign-up?utm_source=github&utm_medium=oss&utm_campaign=org-profile">14-day free trial, no credit card</a>
 </p>
 
 ## Build on Calven
@@ -24,7 +24,7 @@ Every repo here is open source under the MIT license.
 
 ### Connect your AI tools
 
-**[calven-mcp](https://github.com/calven-ai/calven-mcp)**: a remote MCP server that puts your approved GTM context, with sources, in Claude, ChatGPT, Codex, Cursor and Copilot. Sign in with OAuth. Its plugin adds skills for battlecards, deal prep, on-message drafts, customer evidence and win/loss dashboards.
+**[calven-mcp](https://github.com/calven-ai/calven-mcp)**: a remote MCP server that puts your product marketing brain, with sources, in Claude, ChatGPT, Codex, Cursor and Copilot. Sign in with OAuth. Its plugin adds skills for battlecards, deal prep, on-message drafts, customer evidence and win/loss dashboards.
 
 ### Run your marketing as code
 
